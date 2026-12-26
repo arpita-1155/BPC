@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharamchetnya Pest Control & Housekeeping Services | Gurugram</title>
+  <meta name="description" content="Trusted pest control and housekeeping services in Gurugram, Delhi NCR, Haryana & Rajasthan since 2010. Eco-friendly, non-toxic solutions for hospitals, schools, banks, corporates & homes." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B2D5C',
+              dark: '#071E3D',
+              light: '#154282',
+            },
+            brandred: {
+              DEFAULT: '#E62E2D',
+              dark: '#C41F1E',
+              light: '#FF4D4C',
+            },
+            slatebg: '#F4F6F9',
+            eco: '#10B981',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1e293b;
+      background-color: #ffffff;
+    }
+    h1, h2, h3, h4, h5 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .hero-pattern {
+      background-color: #0B2D5C;
+      background-image:
+        radial-gradient(at 85% 15%, rgba(230, 46, 45, 0.16) 0px, transparent 50%),
+        radial-gradient(at 10% 90%, rgba(16, 185, 129, 0.14) 0px, transparent 50%),
+        linear-gradient(135deg, #071E3D 0%, #0B2D5C 55%, #123B75 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .tab-active {
+      background-color: #0B2D5C;
+      color: #ffffff;
+      box-shadow: 0 8px 20px -6px rgba(11, 45, 92, 0.45);
+    }
+    .toast-enter {
+      animation: slideInUp 0.35s ease-out forwards;
+    }
+    @keyframes slideInUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandred/20 selection:text-navy">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-dark text-slate-200 text-xs py-2 hidden md:block border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+      <div class="flex items-center space-x-6">
+        <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-eco"></i> Sector 10A, Gurugram, Haryana 122001</span>
+        <span class="flex items-center gap-2"><i class="fa-solid fa-envelope text-brandred"></i> <a href="mailto:bharamchetnya.2012@gmail.com" class="hover:text-white transition">bharamchetnya.2012@gmail.com</a></span>
+      </div>
+      <div class="flex items-center space-x-5">
+        <span class="text-slate-400">GSTIN: <strong class="text-white font-medium">06CRUPK1454R4ZU</strong></span>
+        <a href="tel:+919716164850" class="flex items-center gap-1.5 font-semibold text-white hover:text-eco transition">
+          <i class="fa-solid fa-phone text-eco"></i> +91 97161 64850
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Brand Logo (Crisp Inline SVG "BC" Monogram) -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 rounded-xl bg-slatebg flex items-center justify-center shadow-sm border border-slate-200 group-hover:scale-105 transition-transform">
+            <svg viewBox="0 0 100 100" class="w-10 h-10" aria-label="Bharamchetnya BC Logo">
+              <!-- Stylized Red B -->
+              <text x="14" y="66" font-family="Georgia, serif" font-weight="bold" font-style="italic" font-size="68" fill="#E62E2D">B</text>
+              <!-- Stylized Navy C -->
+              <text x="41" y="84" font-family="Georgia, serif" font-weight="bold" font-style="italic" font-size="66" fill="#0B2D5C">C</text>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-xl font-extrabold tracking-tight text-navy">Bharamchetnya</span>
+            <span class="block text-[11px] font-semibold uppercase tracking-wider text-brandred">Pest Control &amp; Housekeeping</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-slate-700">
+          <a href="#about" class="hover:text-navy transition">About</a>
+          <a href="#services" class="hover:text-navy transition">Services</a>
+          <a href="#process" class="hover:text-navy transition">Process</a>
+          <a href="#clients" class="hover:text-navy transition">Clients</a>
+          <a href="#contact" class="hover:text-navy transition">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#contact" class="inline-flex items-center gap-2 bg-brandred hover:bg-brandred-dark text-white text-sm font-bold px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+            <i class="fa-solid fa-calendar-check"></i> Book Free Inspection
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-navy hover:bg-slatebg focus:outline-none">
+          <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <a href="#about" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">About Us</a>
+      <a href="#services" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">Our Services</a>
+      <a href="#process" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">6-Step Process</a>
+      <a href="#clients" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">Esteemed Clients</a>
+      <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl font-semibold text-slate-700 hover:bg-slatebg hover:text-navy">Contact Us</a>
+      <div class="pt-3 flex flex-col gap-2">
+        <a href="#contact" class="mobile-link text-center bg-brandred text-white font-bold py-3 rounded-xl shadow">Book Free Inspection</a>
+        <a href="tel:+919716164850" class="text-center bg-navy text-white font-bold py-3 rounded-xl shadow"><i class="fa-solid fa-phone mr-2"></i>+91 97161 64850</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Hero Section -->
+  <section id="home" class="hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Hero Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm font-semibold tracking-wide text-emerald-300">
+            <i class="fa-solid fa-shield-halved"></i>
+            Trusted Since 2010 • Eco-Friendly &amp; Certified
+          </div>
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+            Your Trusted Partner for a <span class="text-emerald-400">Cleaner, Healthier</span> Environment
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
+            Delivering <strong>15+ years of excellence since 2010</strong> in eco-friendly, non-toxic pest control and professional housekeeping services across <strong>Gurugram, Delhi NCR, Haryana &amp; Rajasthan</strong>.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-brandred hover:bg-brandred-dark text-white font-bold px-7 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 text-center">
+              <i class="fa-solid fa-clipboard-check"></i> Request Free Site Inspection
+            </a>
+            <a href="tel:+919716164850" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-7 py-4 rounded-xl transition-all text-center">
+              <i class="fa-solid fa-phone-volume text-emerald-400"></i> Call Now: +91 9716164850
+            </a>
+          </div>
+          <!-- Quick Trust Indicators -->
+          <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300">
+            <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-eco"></i> 1-Year Anti-Termite Warranty</span>
+            <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-eco"></i> Low-Odour Safe Products</span>
+            <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-eco"></i> Trained Uniformed Staff</span>
+          </div>
+        </div>
+
+        <!-- Hero Right Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-5">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-emerald-300 font-semibold">Facility Excellence</p>
+                <h3 class="text-xl font-bold text-white mt-0.5">Industries We Protect</h3>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-brandred/20 border border-brandred/40 flex items-center justify-center">
+                <i class="fa-solid fa-building-shield text-2xl text-red-300"></i>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-sm">
+              <div class="bg-white/10 rounded-xl p-3.5 flex items-center gap-3">
+                <i class="fa-solid fa-hospital text-emerald-300 text-lg"></i>
+                <span class="font-medium">Hospitals &amp; Care</span>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 flex items-center gap-3">
+                <i class="fa-solid fa-graduation-cap text-amber-300 text-lg"></i>
+                <span class="font-medium">Schools &amp; Campuses</span>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 flex items-center gap-3">
+                <i class="fa-solid fa-building-columns text-sky-300 text-lg"></i>
+                <span class="font-medium">Banks &amp; Govt</span>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 flex items-center gap-3">
+                <i class="fa-solid fa-industry text-rose-300 text-lg"></i>
+                <span class="font-medium">Corporate &amp; Plants</span>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 flex items-center gap-3 col-span-2">
+                <i class="fa-solid fa-house-chimney-user text-teal-300 text-lg"></i>
+                <span class="font-medium">Residential Societies, Villas &amp; PGs</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-slate-300">
+              <span>Emergency Response Available</span>
+              <a href="https://wa.me/919716164850?text=Hello%20Bharamchetnya%20Team,%20I%20would%20like%20to%20request%20a%20free%20site%20inspection." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-emerald-300 hover:text-emerald-200 font-bold">
+                <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Us
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Stats / Highlights Bar -->
+  <section class="relative z-20 -mt-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 p-6 sm:p-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 text-center">
+      <div class="space-y-1">
+        <div class="text-3xl font-extrabold text-navy">15+</div>
+        <div class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Years Experience</div>
+        <div class="text-[11px] text-slate-400">Since 2010</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-3xl font-extrabold text-brandred">20+</div>
+        <div class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Hospitals &amp; Clinics</div>
+        <div class="text-[11px] text-slate-400">Healthcare Clients</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-3xl font-extrabold text-navy">83</div>
+        <div class="text-xs font-semibold text-slate-600 uppercase tracking-wide">SBI Branches</div>
+        <div class="text-[11px] text-slate-400">Region 3 &amp; 4 NCR</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-3xl font-extrabold text-navy">65</div>
+        <div class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Indian Bank</div>
+        <div class="text-[11px] text-slate-400">Branches Served</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-3xl font-extrabold text-eco">12+</div>
+        <div class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Euro Int. Schools</div>
+        <div class="text-[11px] text-slate-400">Multi-City Campuses</div>
+      </div>
+      <div class="space-y-1">
+        <div class="text-3xl font-extrabold text-navy">10+</div>
+        <div class="text-xs font-semibold text-slate-600 uppercase tracking-wide">Societies &amp; Projects</div>
+        <div class="text-[11px] text-slate-400">Residential Care</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. About Us Section -->
+  <section id="about" class="py-20 bg-slatebg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-brandred font-bold text-xs uppercase tracking-widest">Who We Are</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Over a Decade of Operational Excellence</h2>
+        <p class="text-slate-600 mt-4 leading-relaxed">
+          Established in <strong>2010</strong> and led by <strong>Mrs. Vijaya Karande</strong> (Proprietorship), <strong>Bharamchetnya Pest Control and Housekeeping Services</strong> goes beyond basic maintenance—we restore peace of mind through scientifically backed, eco-friendly facility solutions.
+        </p>
+      </div>
+
+      <!-- Vision & Mission Cards -->
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <!-- Vision Card -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-navy/10 text-navy flex items-center justify-center mb-5">
+            <i class="fa-solid fa-eye text-xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-navy mb-3">Our Vision</h3>
+          <p class="text-slate-600 leading-relaxed">
+            To emerge as the undisputed leader and most trusted partner in the pest control and housekeeping sectors, recognized for setting new industry benchmarks in quality, safety, and innovation across residential, commercial, and industrial environments.
+          </p>
+        </div>
+
+        <!-- Mission Card -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-2xl bg-brandred/10 text-brandred flex items-center justify-center mb-5">
+            <i class="fa-solid fa-bullseye text-xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-navy mb-3">Our Mission</h3>
+          <ul class="space-y-3 text-slate-600">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-check text-eco mt-1"></i>
+              <span><strong>Tailored Excellence:</strong> Customized approaches designed for the unique spatial and operational challenges of each facility.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-check text-eco mt-1"></i>
+              <span><strong>Safety &amp; Sustainability:</strong> Scientifically backed, environmentally responsible products safe for people, pets, and the planet.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-check text-eco mt-1"></i>
+              <span><strong>Empowering Our Workforce:</strong> Continuous training, integrity, and operational excellence to guarantee dependable service delivery.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Core Badges -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 flex items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-eco flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-leaf text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy text-sm">Eco-Friendly &amp; Non-Toxic</h4>
+            <p class="text-xs text-slate-500">Safe, low-odour approved products</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 flex items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-blue-100 text-navy flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-user-shield text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy text-sm">Trained Uniformed Staff</h4>
+            <p class="text-xs text-slate-500">ID-verified &amp; supervised teams</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 flex items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-red-100 text-brandred flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-award text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy text-sm">1-Year Anti-Termite Warranty</h4>
+            <p class="text-xs text-slate-500">With periodic inspection visits</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 flex items-center gap-4">
+          <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-file-signature text-lg"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-navy text-sm">Transparent Reporting</h4>
+            <p class="text-xs text-slate-500">Service report after every visit</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Services Section (Tabbed) -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="text-brandred font-bold text-xs uppercase tracking-widest">What We Offer</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Comprehensive Service Pillars</h2>
+          <p class="text-slate-600 mt-3">Integrated pest eradication and facility housekeeping tailored for residential, commercial, healthcare, and industrial spaces.</p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="inline-flex bg-slatebg p-1.5 rounded-2xl border border-slate-200 self-start">
+          <button onclick="switchServiceTab('pest')" id="tab-pest" class="tab-active px-5 py-2.5 rounded-xl text-sm font-bold transition-all">
+            <i class="fa-solid fa-bug-slash mr-1.5"></i> Pest Control (6)
+          </button>
+          <button onclick="switchServiceTab('housekeeping')" id="tab-housekeeping" class="px-5 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:text-navy transition-all">
+            <i class="fa-solid fa-broom mr-1.5"></i> Housekeeping (3)
+          </button>
+        </div>
+      </div>
+
+      <!-- Pest Control Services Grid (6 Cards) -->
+      <div id="services-pest" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-navy/30 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-navy group-hover:text-white text-navy flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-spray-can-sparkles text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">General Pest Control</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Targeted treatment for cockroaches, ants, spiders, silverfish, flies, and other crawling or flying insects using safe, approved methods.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-brandred/30 hover:shadow-xl transition-all">
+          <div class="flex justify-between items-start mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-brandred group-hover:text-white text-brandred flex items-center justify-center shadow-sm transition-colors">
+              <i class="fa-solid fa-shield-virus text-xl"></i>
+            </div>
+            <span class="text-[11px] font-bold bg-red-100 text-brandred px-2.5 py-1 rounded-full">1-Yr Warranty</span>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Anti-Termite Treatment</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Pre-construction and post-construction termite control including precision drilling, injection, and soil barrier treatment with follow-up inspections.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-navy/30 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-navy group-hover:text-white text-navy flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-shield-cat text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Rodent Control</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Comprehensive inspection, baiting, trapping, and structural proofing to keep rats and mice out of homes, kitchens, warehouses, and facilities.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-navy/30 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-navy group-hover:text-white text-navy flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-bed text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Bed Bug Eradication</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Detailed inspection and multi-stage specialized treatment for complete elimination—ideal for hotels, PGs, hostels, and residential bedrooms.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-eco/40 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-eco group-hover:text-white text-eco flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-mosquito text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Mosquito &amp; Fly Control</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Thermal fogging, cold misting, spraying, and larvicidal treatments for campuses, residential societies, hospitals, and open grounds.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-eco/40 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-eco group-hover:text-white text-eco flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-pump-medical text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Disinfection &amp; Sanitization</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Hospital-grade surface and area sanitization services for healthcare facilities, educational campuses, banks, and commercial premises.</p>
+        </div>
+      </div>
+
+      <!-- Housekeeping & Facility Services Grid (3 Cards) -->
+      <div id="services-housekeeping" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-navy/30 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-navy group-hover:text-white text-navy flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-building text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Commercial &amp; Office Cleaning</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Daily and periodic professional cleaning tailored for corporate offices, hospitals, schools, banks, and retail establishments.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-eco/40 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-eco group-hover:text-white text-eco flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-people-group text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Housekeeping Manpower Supply</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Trained, uniformed, and supervised housekeeping staff deployed on contract for residential societies, factories, and institutions.</p>
+        </div>
+
+        <div class="group bg-slatebg hover:bg-white rounded-3xl p-7 border border-slate-200 hover:border-brandred/30 hover:shadow-xl transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-white group-hover:bg-brandred group-hover:text-white text-brandred flex items-center justify-center shadow-sm mb-5 transition-colors">
+            <i class="fa-solid fa-user-lock text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-navy mb-2">Security Services</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Reliable, alert security manpower dedicated to protecting residential societies, industrial plants, warehouses, and commercial units.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Our 6-Step Process & Service Guarantee -->
+  <section id="process" class="py-20 bg-navy text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">How We Work</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Our Documented 6-Step Process</h2>
+        <p class="text-slate-300 mt-3">Every assignment follows a clear, traceable workflow so you always know what to expect.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
+        <div class="glass-card rounded-2xl p-6 relative">
+          <span class="text-4xl font-extrabold text-white/15 absolute top-4 right-5">01</span>
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-1.5">Site Survey</h3>
+          <p class="text-sm text-slate-300">Our supervisor inspects the premises, identifies problem areas, and understands your specific needs.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 relative">
+          <span class="text-4xl font-extrabold text-white/15 absolute top-4 right-5">02</span>
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-file-pen"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-1.5">Customised Plan</h3>
+          <p class="text-sm text-slate-300">We prepare a tailored treatment or cleaning plan, schedule, and transparent quotation for your facility.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 relative">
+          <span class="text-4xl font-extrabold text-white/15 absolute top-4 right-5">03</span>
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-1.5">Execution</h3>
+          <p class="text-sm text-slate-300">Trained, uniformed staff execute the work using approved products, modern equipment, and safety gear.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 relative">
+          <span class="text-4xl font-extrabold text-white/15 absolute top-4 right-5">04</span>
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-list-check"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-1.5">Quality Check</h3>
+          <p class="text-sm text-slate-300">A dedicated supervisor verifies every detail against our checklist before closing the service visit.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 relative">
+          <span class="text-4xl font-extrabold text-white/15 absolute top-4 right-5">05</span>
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-file-lines"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-1.5">Reporting</h3>
+          <p class="text-sm text-slate-300">A documented service report is shared with the client after every single visit for complete traceability.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6 relative">
+          <span class="text-4xl font-extrabold text-white/15 absolute top-4 right-5">06</span>
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-rotate"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-1.5">Follow-Up</h3>
+          <p class="text-sm text-slate-300">Periodic reviews and prompt re-service when required to ensure lasting, pest-free protection.</p>
+        </div>
+      </div>
+
+      <!-- Service Guarantee Callout Box -->
+      <div class="bg-white text-slate-800 rounded-3xl p-8 sm:p-10 shadow-2xl border-l-8 border-brandred">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-brandred mb-2">Our Service Guarantee</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-navy">We Stand Behind Every Job</h3>
+            <p class="text-slate-600 mt-2 text-sm">Reliable protection backed by clear warranty commitments and responsive supervisor support.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 flex-1">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-eco text-lg mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-navy text-sm">1-Year Anti-Termite Warranty</h4>
+                <p class="text-xs text-slate-500">Includes periodic inspection visits</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-eco text-lg mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-navy text-sm">Re-Service Assurance</h4>
+                <p class="text-xs text-slate-500">Free re-treatment if pests reappear</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-eco text-lg mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-navy text-sm">Prompt Response</h4>
+                <p class="text-xs text-slate-500">Fast complaint &amp; request handling</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-eco text-lg mt-0.5"></i>
+              <div>
+                <h4 class="font-bold text-navy text-sm">Transparent Reporting</h4>
+                <p class="text-xs text-slate-500">Signed visit records every time</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Esteemed Clients Section (Interactive Filter Tabs) -->
+  <section id="clients" class="py-20 bg-slatebg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-10">
+        <span class="text-brandred font-bold text-xs uppercase tracking-widest">Proven Track Record</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Our Esteemed Clientele</h2>
+        <p class="text-slate-600 mt-3">Proudly serving leading hospitals, schools, banks, government offices, industrial units, and residential societies.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-2 mb-10" id="client-filters">
+        <button data-filter="all" class="client-tab tab-active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-transparent transition">All</button>
+        <button data-filter="healthcare" class="client-tab bg-white text-slate-700 hover:text-navy px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-200 transition">Healthcare (26)</button>
+        <button data-filter="schools" class="client-tab bg-white text-slate-700 hover:text-navy px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-200 transition">Schools</button>
+        <button data-filter="banking" class="client-tab bg-white text-slate-700 hover:text-navy px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-200 transition">Banking &amp; Govt</button>
+        <button data-filter="corporate" class="client-tab bg-white text-slate-700 hover:text-navy px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-200 transition">Corporate &amp; Industrial</button>
+        <button data-filter="residential" class="client-tab bg-white text-slate-700 hover:text-navy px-4 py-2 rounded-xl text-xs sm:text-sm font-bold border border-slate-200 transition">Residential</button>
+      </div>
+
+      <!-- Dynamic Clients Grid -->
+      <div id="clients-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Contact & Free Site Inspection Section -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12">
+        <!-- Contact Info & Compliance -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-brandred font-bold text-xs uppercase tracking-widest">Get In Touch</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Request a Free Site Inspection</h2>
+            <p class="text-slate-600 mt-3 text-sm leading-relaxed">
+              Need fast, reliable pest control or housekeeping staff? Reach out directly or fill out the form for a customized, no-obligation quotation.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slatebg border border-slate-200">
+              <div class="w-10 h-10 rounded-xl bg-navy text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy text-sm">Registered Office</h4>
+                <p class="text-sm text-slate-600">H. No. 1779, Ground Floor, Sector 10A, Gurugram, Haryana 122001</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slatebg border border-slate-200">
+              <div class="w-10 h-10 rounded-xl bg-brandred text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy text-sm">Phone / WhatsApp</h4>
+                <div class="flex flex-col text-sm font-semibold text-navy">
+                  <a href="tel:+919716164850" class="hover:text-brandred transition">+91 9716164850</a>
+                  <a href="tel:+918287971967" class="hover:text-brandred transition">+91 8287971967</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-2xl bg-slatebg border border-slate-200">
+              <div class="w-10 h-10 rounded-xl bg-eco text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-navy text-sm">Official Email</h4>
+                <a href="mailto:bharamchetnya.2012@gmail.com" class="text-sm text-slate-600 hover:text-navy font-medium break-all">bharamchetnya.2012@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919716164850?text=Hello%20Bharamchetnya%20Pest%20Control,%20I%20would%20like%20to%20book%20a%20free%20site%20inspection." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-eco hover:bg-emerald-600 text-white font-bold py-3.5 rounded-xl shadow-md transition">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Chat Directly on WhatsApp
+          </a>
+
+          <!-- Corporate Compliance Card -->
+          <div class="rounded-2xl border border-slate-200 p-5 bg-slate-50 text-xs space-y-2">
+            <h4 class="font-bold text-navy text-sm flex items-center gap-2">
+              <i class="fa-solid fa-building-circle-check text-navy"></i> Corporate &amp; Compliance Info
+            </h4>
+            <div class="grid grid-cols-2 gap-2 pt-1 text-slate-600">
+              <div><span class="text-slate-400 block">Firm Type</span><strong class="text-slate-800">Proprietorship</strong></div>
+              <div><span class="text-slate-400 block">Proprietor</span><strong class="text-slate-800">Mrs. Vijaya Karande</strong></div>
+              <div><span class="text-slate-400 block">GSTIN</span><strong class="text-slate-800">06CRUPK1454R4ZU</strong></div>
+              <div><span class="text-slate-400 block">Service Areas</span><strong class="text-slate-800">Gurugram, NCR, HR &amp; RJ</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-slatebg rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+            <h3 class="text-2xl font-bold text-navy mb-2">Book Your Free Site Inspection</h3>
+            <p class="text-sm text-slate-500 mb-6">Fill in your details below and our supervisor will get back to you promptly.</p>
+
+            <form id="inspection-form" class="space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-navy uppercase tracking-wide mb-1.5">Full Name *</label>
+                  <input type="text" id="name" required placeholder="e.g. Rajesh Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-navy uppercase tracking-wide mb-1.5">Phone Number *</label>
+                  <input type="tel" id="phone" required placeholder="+91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-navy uppercase tracking-wide mb-1.5">Email Address</label>
+                  <input type="email" id="email" placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-navy uppercase tracking-wide mb-1.5">Property Type *</label>
+                  <select id="property" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy">
+                    <option value="Residential / Home">Residential / Home</option>
+                    <option value="Hospital / Healthcare">Hospital / Healthcare</option>
+                    <option value="School / Institution">School / Institution</option>
+                    <option value="Bank / Govt Office">Bank / Govt Office</option>
+                    <option value="Corporate / Industrial">Corporate / Industrial</option>
+                    <option value="Residential Society">Residential Society</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-navy uppercase tracking-wide mb-1.5">Service Needed *</label>
+                <select id="service" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy">
+                  <option value="General Pest Control">General Pest Control</option>
+                  <option value="Anti-Termite Treatment (1-Year Warranty)">Anti-Termite Treatment (1-Year Warranty)</option>
+                  <option value="Rodent Control">Rodent Control</option>
+                  <option value="Bed Bug Eradication">Bed Bug Eradication</option>
+                  <option value="Mosquito & Fly Control">Mosquito &amp; Fly Control</option>
+                  <option value="Disinfection & Sanitization">Disinfection &amp; Sanitization</option>
+                  <option value="Commercial & Office Cleaning">Commercial &amp; Office Cleaning</option>
+                  <option value="Housekeeping Manpower Supply">Housekeeping Manpower Supply</option>
+                  <option value="Security Services">Security Services</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-navy uppercase tracking-wide mb-1.5">Message / Location Details</label>
+                <textarea id="message" rows="3" placeholder="Tell us about your premises, area size, or preferred inspection time..." class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-navy/30 focus:border-navy"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-navy hover:bg-navy-light text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i> Submit Inquiry &amp; Request Inspection
+              </button>
+            </form>
+
+            <!-- Confirmation Box (Hidden by default) -->
+            <div id="form-success" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 toast-enter">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-eco text-2xl mt-0.5"></i>
+                <div class="space-y-2 flex-1">
+                  <h4 class="font-bold text-base">Thank you! Your inquiry is ready.</h4>
+                  <p class="text-sm text-emerald-800">Click below to send this pre-filled request directly to our team on WhatsApp for the fastest response.</p>
+                  <div class="flex flex-wrap gap-3 pt-1">
+                    <a id="wa-prefill-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-eco hover:bg-emerald-600 text-white text-sm font-bold px-4 py-2 rounded-xl transition">
+                      <i class="fa-brands fa-whatsapp text-lg"></i> Send via WhatsApp
+                    </a>
+                    <button type="button" onclick="resetForm()" class="text-sm font-semibold text-emerald-800 hover:underline px-2 py-2">Submit another request</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Footer -->
+  <footer class="bg-navy-dark text-slate-300 pt-14 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center">
+              <svg viewBox="0 0 100 100" class="w-8 h-8">
+                <text x="14" y="66" font-family="Georgia, serif" font-weight="bold" font-style="italic" font-size="68" fill="#E62E2D">B</text>
+                <text x="41" y="84" font-family="Georgia, serif" font-weight="bold" font-style="italic" font-size="66" fill="#0B2D5C">C</text>
+              </svg>
+            </div>
+            <div>
+              <span class="block text-lg font-extrabold text-white">Bharamchetnya</span>
+              <span class="block text-[10px] uppercase tracking-wider text-slate-400">Pest Control &amp; Housekeeping Services</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 max-w-sm leading-relaxed">
+            Your trusted partner for a cleaner, healthier environment since 2010. Eco-friendly pest management and facility housekeeping across Gurugram, Delhi NCR, Haryana &amp; Rajasthan.
+          </p>
+          <p class="text-xs text-slate-400">GSTIN: <strong class="text-white">06CRUPK1454R4ZU</strong></p>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+            <li><a href="#services" class="hover:text-white transition">Pest Control Services</a></li>
+            <li><a href="#process" class="hover:text-white transition">Our 6-Step Process</a></li>
+            <li><a href="#clients" class="hover:text-white transition">Esteemed Clients</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Free Site Inspection</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4">
+          <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li class="flex items-start gap-2.5"><i class="fa-solid fa-location-dot text-eco mt-1"></i><span>H. No. 1779, Ground Floor, Sector 10A, Gurugram, Haryana 122001</span></li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-phone text-brandred"></i><span>+91 9716164850 / +91 8287971967</span></li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-envelope text-emerald-400"></i><a href="mailto:bharamchetnya.2012@gmail.com" class="hover:text-white">bharamchetnya.2012@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 gap-3">
+        <p>&copy; 2026 Bharamchetnya Pest Control and Housekeeping Services. All rights reserved.</p>
+        <p>Proprietor: Mrs. Vijaya Karande &bull; Sector 10A, Gurugram</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // 1. Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.classList.toggle('fa-bars');
+      menuIcon.classList.toggle('fa-xmark');
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.add('fa-bars');
+        menuIcon.classList.remove('fa-xmark');
+      });
+    });
+
+    // 2. Service Pillar Tabs
+    function switchServiceTab(tab) {
+      const pestGrid = document.getElementById('services-pest');
+      const hkGrid = document.getElementById('services-housekeeping');
+      const pestBtn = document.getElementById('tab-pest');
+      const hkBtn = document.getElementById('tab-housekeeping');
+
+      if (tab === 'pest') {
+        pestGrid.classList.remove('hidden');
+        hkGrid.classList.add('hidden');
+        pestBtn.classList.add('tab-active');
+        pestBtn.classList.remove('text-slate-600');
+        hkBtn.classList.remove('tab-active');
+        hkBtn.classList.add('text-slate-600');
+      } else {
+        hkGrid.classList.remove('hidden');
+        pestGrid.classList.add('hidden');
+        hkBtn.classList.add('tab-active');
+        hkBtn.classList.remove('text-slate-600');
+        pestBtn.classList.remove('tab-active');
+        pestBtn.classList.add('text-slate-600');
+      }
+    }
+
+    // 3. Esteemed Clients Data & Filter
+    const clientsData = [
+      // Healthcare (26)
+      { name: 'Aryan Hospital', detail: 'Old Railway Road, Gurugram', category: 'healthcare' },
+      { name: 'Shetla Hospital', detail: 'New Railway Road, Gurugram', category: 'healthcare' },
+      { name: 'Sethi Hospital', detail: 'Basai Road, Gurugram', category: 'healthcare' },
+      { name: 'Kathuria Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Gyandeep Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Niravata Hospital', detail: 'Sector 89, Gurugram', category: 'healthcare' },
+      { name: 'Aman Hospital', detail: 'Pataudi Road / Sector 89', category: 'healthcare' },
+      { name: 'Sarvmangala Hospital', detail: 'Sector 89, Gurugram', category: 'healthcare' },
+      { name: 'Navjeevan Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Alfa Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Sahara 1 Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Umang Hospital', detail: 'Pataudi Road, Gurugram', category: 'healthcare' },
+      { name: 'Kamla Hospital', detail: 'Pataudi Road, Gurugram', category: 'healthcare' },
+      { name: 'Aayu Hospital', detail: 'Khandsa Road, Gurugram', category: 'healthcare' },
+      { name: 'Optimus Hospital', detail: 'Dwarka Expressway / Sector 89', category: 'healthcare' },
+      { name: 'Thakral Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Major Hospital', detail: 'Sector 45, Gurugram', category: 'healthcare' },
+      { name: 'Dr. Lal PathLabs Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Tirathram Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Vibramt Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Aarogya Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'Balaji Hospital', detail: 'Gurugram', category: 'healthcare' },
+      { name: 'MRS Hospital', detail: 'Pataudi Road, Gurugram', category: 'healthcare' },
+      { name: 'SPES Hospital', detail: 'Shanti Nagar, Gurugram', category: 'healthcare' },
+      { name: 'Akshayvat Elder Care', detail: 'Sector 45, Gurugram', category: 'healthcare' },
+      { name: 'Hexa Two Eldercare Pvt. Ltd.', detail: 'Elder Care Facility', category: 'healthcare' },
+
+      // Schools
+      { name: 'Euro International School (13 Branches)', detail: 'Sec 10, 37D, 45, 48, 51, 67D, 84, 109 Gurugram, Dharuhera, Rewari, Bhiwadi, Faridabad, Kanina', category: 'schools' },
+      { name: 'EWS School', detail: 'Sector 99A, Gurugram', category: 'schools' },
+      { name: 'The Satya Educational Society', detail: 'Mayfield Garden, Sector 51', category: 'schools' },
+      { name: 'Rockford School', detail: 'Sector 37D, Gurugram / Gandhi Nagar', category: 'schools' },
+      { name: 'DPS School', detail: 'Sector 65, Gurugram', category: 'schools' },
+
+      // Banking & Govt
+      { name: 'State Bank of India (SBI)', detail: 'CRM Campus 02, Sec 18 (RBO-3) & 83 Branches in Delhi NCR', category: 'banking' },
+      { name: 'Indian Bank', detail: '65 Branches in Delhi NCR', category: 'banking' },
+      { name: 'Income Tax Office', detail: 'Sector 18, Gurugram', category: 'banking' },
+      { name: 'HSIIDC Office', detail: 'Sector 18, Gurugram', category: 'banking' },
+
+      // Corporate & Industrial
+      { name: 'BPTP Projects', detail: 'Park Serene, Park Generation, Park Street, Park Terra, Amstoria', category: 'corporate' },
+      { name: 'CDS Corporate Office', detail: 'Udyog Vihar Phase 5, Sector 18', category: 'corporate' },
+      { name: 'VEE VEE Properties Pvt. Ltd.', detail: 'Commercial Real Estate', category: 'corporate' },
+      { name: 'Value Bazaar Departmental Store', detail: 'Sector 10, Gurugram', category: 'corporate' },
+      { name: 'Maa Lakshmi Cement & Sanitary', detail: 'Commercial Establishment', category: 'corporate' },
+      { name: 'Enkay India Rubber Co. Pvt. Ltd.', detail: 'Industrial Unit', category: 'corporate' },
+      { name: 'Deccan Facility Management', detail: 'Facility Partner', category: 'corporate' },
+      { name: 'Skye Batteries Pvt. Ltd.', detail: 'MIDC Nighoje, Pune', category: 'corporate' },
+      { name: 'Elite Plast Autosystem Pvt. Ltd.', detail: 'Bhamboli, Pune', category: 'corporate' },
+      { name: 'Omkar Dise Pvt. Ltd.', detail: 'Moshi, Pune', category: 'corporate' },
+      { name: 'Om Sai Logistic', detail: 'Sipcot Industrial Park, Chennai', category: 'corporate' },
+      { name: 'Sipzii OCN Global Pvt. Ltd.', detail: 'Chakan, Pune', category: 'corporate' },
+
+      // Residential Societies
+      { name: 'Lord Shiva Co-Op Society', detail: 'Sector 10A, Gurugram', category: 'residential' },
+      { name: 'Meghdoot Society', detail: 'Sector 10A, Gurugram', category: 'residential' },
+      { name: 'Pelican Society', detail: 'Sector 10A, Gurugram', category: 'residential' },
+      { name: 'Corona Optimus Society', detail: 'Sector 37C, Gurugram', category: 'residential' },
+      { name: 'RPF Officers Society', detail: 'Sector 9A, Gurugram', category: 'residential' },
+      { name: 'Jammu & Kashmir Employee Society', detail: 'Sector 9A, Gurugram', category: 'residential' },
+      { name: 'BPTP Park Serene / Generation / Terra / Amstoria', detail: 'Sec 37D & Sec 102, Gurugram', category: 'residential' },
+      { name: 'Roshni Ji Sainara Society', detail: 'Sector 81, Gurugram', category: 'residential' },
+      { name: 'Kanina Kothi', detail: 'Residential Estate', category: 'residential' },
+      { name: 'PG Accommodation (16 Rooms)', detail: 'Sector 45, Gurugram', category: 'residential' },
+      { name: 'Dr. Rajindar Singh Villa', detail: 'Bhiwadi, Rajasthan', category: 'residential' },
+    ];
+
+    const categoryMeta = {
+      healthcare: { label: 'Healthcare', icon: 'fa-hospital', color: 'text-emerald-600 bg-emerald-50' },
+      schools: { label: 'School', icon: 'fa-graduation-cap', color: 'text-amber-600 bg-amber-50' },
+      banking: { label: 'Banking & Govt', icon: 'fa-building-columns', color: 'text-blue-700 bg-blue-50' },
+      corporate: { label: 'Corporate', icon: 'fa-industry', color: 'text-rose-600 bg-rose-50' },
+      residential: { label: 'Residential', icon: 'fa-house', color: 'text-teal-700 bg-teal-50' },
+    };
+
+    const clientsGrid = document.getElementById('clients-grid');
+
+    function renderClients(filter = 'all') {
+      const filtered = filter === 'all' ? clientsData : clientsData.filter(c => c.category === filter);
+      clientsGrid.innerHTML = filtered.map(c => {
+        const meta = categoryMeta[c.category];
+        return `
+          <div class="bg-white rounded-2xl p-4 border border-slate-200 hover:border-navy/30 hover:shadow-md transition flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl ${meta.color} flex items-center justify-center shrink-0">
+              <i class="fa-solid ${meta.icon}"></i>
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-bold text-navy text-sm leading-snug">${c.name}</h4>
+              <p class="text-xs text-slate-500 mt-0.5">${c.detail}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    renderClients('all');
+
+    document.querySelectorAll('.client-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.client-tab').forEach(b => {
+          b.classList.remove('tab-active');
+          b.classList.add('bg-white', 'text-slate-700', 'border-slate-200');
+        });
+        btn.classList.add('tab-active');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border-slate-200');
+        renderClients(btn.getAttribute('data-filter'));
+      });
+    });
+
+    // 4. Inspection Form Submission with WhatsApp Pre-fill
+    const form = document.getElementById('inspection-form');
+    const successBox = document.getElementById('form-success');
+    const waLink = document.getElementById('wa-prefill-link');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const property = document.getElementById('property').value;
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+
+      const text = `Hello Bharamchetnya Team,%0A*Free Site Inspection Request*%0A- Name: ${encodeURIComponent(name)}%0A- Phone: ${encodeURIComponent(phone)}%0A- Email: ${encodeURIComponent(email || 'N/A')}%0A- Property: ${encodeURIComponent(property)}%0A- Service: ${encodeURIComponent(service)}%0A- Message: ${encodeURIComponent(message || 'Please schedule an inspection.')}`;
+
+      waLink.href = `https://wa.me/919716164850?text=${text}`;
+      successBox.classList.remove('hidden');
+      successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    function resetForm() {
+      form.reset();
+      successBox.classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
